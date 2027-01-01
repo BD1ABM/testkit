@@ -1,0 +1,44 @@
+[
+  {
+    "id": "B-A1",
+    "min": "18", "max": "60",
+    "values": [17, 18, 19, 59, 60, 61],
+    "accepted": [18, 19, 59, 60]
+  },
+  {
+    "id": "B-A2",
+    "min": "18", "max": "18",
+    "values": [17, 18, 19],
+    "accepted": [18]
+  },
+  {
+    "id": "B-A3",
+    "min": "0", "max": "1",
+    "values": [-1, 0, 1, 2],
+    "accepted": [0, 1]
+  },
+  {
+    "id": "B-A4",
+    "min": "-3", "max": "-1",
+    "values": [-4, -3, -2, -1, 0],
+    "accepted": [-3, -2, -1]
+  },
+  { "id": "B-A5-empty", "min": "  ", "max": "60", "error": "REQUIRED" },
+  { "id": "B-A5-decimal", "min": "18.5", "max": "60", "error": "INVALID_INTEGER" },
+  { "id": "B-A5-exponent", "min": "1e2", "max": "60", "error": "INVALID_INTEGER" },
+  { "id": "B-A5-reversed", "min": "60", "max": "18", "error": "REVERSED_RANGE" },
+  {
+    "id": "B02-normalize",
+    "min": " -0 ", "max": "002",
+    "values": [-1, 0, 1, 2, 3],
+    "accepted": [0, 1, 2]
+  },
+  {
+    "id": "B02-limits",
+    "min": "-999999999", "max": "999999999",
+    "values": [-1000000000, -999999999, -999999998, 999999998, 999999999, 1000000000],
+    "accepted": [-999999999, -999999998, 999999998, 999999999]
+  },
+  { "id": "B02-over", "min": "1", "max": "1000000000", "error": "OUT_OF_RANGE" },
+  { "id": "B02-fullwidth", "min": "１８", "max": "60", "error": "INVALID_INTEGER" }
+]

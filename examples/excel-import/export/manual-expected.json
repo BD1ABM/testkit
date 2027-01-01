@@ -1,0 +1,1095 @@
+[
+  {
+    "key": "default",
+    "source": "内置默认或 01",
+    "sheet": "Data",
+    "headers": [
+      "工号",
+      "年龄"
+    ],
+    "base": [
+      "00123",
+      30
+    ],
+    "rules": {
+      "A2": "文本必填",
+      "B2": [
+        18,
+        60,
+        true
+      ]
+    },
+    "pass": 5,
+    "reject": 5,
+    "cases": [
+      {
+        "id": "X01",
+        "address": null,
+        "original": null,
+        "value": null,
+        "accepted": true,
+        "row": [
+          "00123",
+          30
+        ]
+      },
+      {
+        "id": "X02",
+        "address": "A2",
+        "original": "00123",
+        "value": null,
+        "accepted": false,
+        "row": [
+          null,
+          30
+        ]
+      },
+      {
+        "id": "X03",
+        "address": "B2",
+        "original": 30,
+        "value": null,
+        "accepted": false,
+        "row": [
+          "00123",
+          null
+        ]
+      },
+      {
+        "id": "X04",
+        "address": "B2",
+        "original": 30,
+        "value": 17,
+        "accepted": false,
+        "row": [
+          "00123",
+          17
+        ]
+      },
+      {
+        "id": "X05",
+        "address": "B2",
+        "original": 30,
+        "value": 18,
+        "accepted": true,
+        "row": [
+          "00123",
+          18
+        ]
+      },
+      {
+        "id": "X06",
+        "address": "B2",
+        "original": 30,
+        "value": 19,
+        "accepted": true,
+        "row": [
+          "00123",
+          19
+        ]
+      },
+      {
+        "id": "X07",
+        "address": "B2",
+        "original": 30,
+        "value": 59,
+        "accepted": true,
+        "row": [
+          "00123",
+          59
+        ]
+      },
+      {
+        "id": "X08",
+        "address": "B2",
+        "original": 30,
+        "value": 60,
+        "accepted": true,
+        "row": [
+          "00123",
+          60
+        ]
+      },
+      {
+        "id": "X09",
+        "address": "B2",
+        "original": 30,
+        "value": 61,
+        "accepted": false,
+        "row": [
+          "00123",
+          61
+        ]
+      },
+      {
+        "id": "X10",
+        "address": "B2",
+        "original": 30,
+        "value": 18.5,
+        "accepted": false,
+        "row": [
+          "00123",
+          18.5
+        ]
+      }
+    ]
+  },
+  {
+    "key": "department",
+    "source": "02-department.xlsx",
+    "sheet": "Data",
+    "headers": [
+      "工号",
+      "部门",
+      "年龄"
+    ],
+    "base": [
+      "00123",
+      "研发",
+      30
+    ],
+    "rules": {
+      "A2": "文本必填",
+      "C2": [
+        18,
+        60,
+        true
+      ]
+    },
+    "pass": 5,
+    "reject": 5,
+    "cases": [
+      {
+        "id": "X01",
+        "address": null,
+        "original": null,
+        "value": null,
+        "accepted": true,
+        "row": [
+          "00123",
+          "研发",
+          30
+        ]
+      },
+      {
+        "id": "X02",
+        "address": "A2",
+        "original": "00123",
+        "value": null,
+        "accepted": false,
+        "row": [
+          null,
+          "研发",
+          30
+        ]
+      },
+      {
+        "id": "X03",
+        "address": "C2",
+        "original": 30,
+        "value": null,
+        "accepted": false,
+        "row": [
+          "00123",
+          "研发",
+          null
+        ]
+      },
+      {
+        "id": "X04",
+        "address": "C2",
+        "original": 30,
+        "value": 17,
+        "accepted": false,
+        "row": [
+          "00123",
+          "研发",
+          17
+        ]
+      },
+      {
+        "id": "X05",
+        "address": "C2",
+        "original": 30,
+        "value": 18,
+        "accepted": true,
+        "row": [
+          "00123",
+          "研发",
+          18
+        ]
+      },
+      {
+        "id": "X06",
+        "address": "C2",
+        "original": 30,
+        "value": 19,
+        "accepted": true,
+        "row": [
+          "00123",
+          "研发",
+          19
+        ]
+      },
+      {
+        "id": "X07",
+        "address": "C2",
+        "original": 30,
+        "value": 59,
+        "accepted": true,
+        "row": [
+          "00123",
+          "研发",
+          59
+        ]
+      },
+      {
+        "id": "X08",
+        "address": "C2",
+        "original": 30,
+        "value": 60,
+        "accepted": true,
+        "row": [
+          "00123",
+          "研发",
+          60
+        ]
+      },
+      {
+        "id": "X09",
+        "address": "C2",
+        "original": 30,
+        "value": 61,
+        "accepted": false,
+        "row": [
+          "00123",
+          "研发",
+          61
+        ]
+      },
+      {
+        "id": "X10",
+        "address": "C2",
+        "original": 30,
+        "value": 18.5,
+        "accepted": false,
+        "row": [
+          "00123",
+          "研发",
+          18.5
+        ]
+      }
+    ]
+  },
+  {
+    "key": "lower",
+    "source": "内置年龄改 18",
+    "sheet": "Data",
+    "headers": [
+      "工号",
+      "年龄"
+    ],
+    "base": [
+      "00123",
+      18
+    ],
+    "rules": {
+      "A2": "文本必填",
+      "B2": [
+        18,
+        60,
+        true
+      ]
+    },
+    "pass": 4,
+    "reject": 5,
+    "cases": [
+      {
+        "id": "X01",
+        "address": null,
+        "original": null,
+        "value": null,
+        "accepted": true,
+        "row": [
+          "00123",
+          18
+        ]
+      },
+      {
+        "id": "X02",
+        "address": "A2",
+        "original": "00123",
+        "value": null,
+        "accepted": false,
+        "row": [
+          null,
+          18
+        ]
+      },
+      {
+        "id": "X03",
+        "address": "B2",
+        "original": 18,
+        "value": null,
+        "accepted": false,
+        "row": [
+          "00123",
+          null
+        ]
+      },
+      {
+        "id": "X04",
+        "address": "B2",
+        "original": 18,
+        "value": 17,
+        "accepted": false,
+        "row": [
+          "00123",
+          17
+        ]
+      },
+      {
+        "id": "X05",
+        "address": "B2",
+        "original": 18,
+        "value": 19,
+        "accepted": true,
+        "row": [
+          "00123",
+          19
+        ]
+      },
+      {
+        "id": "X06",
+        "address": "B2",
+        "original": 18,
+        "value": 59,
+        "accepted": true,
+        "row": [
+          "00123",
+          59
+        ]
+      },
+      {
+        "id": "X07",
+        "address": "B2",
+        "original": 18,
+        "value": 60,
+        "accepted": true,
+        "row": [
+          "00123",
+          60
+        ]
+      },
+      {
+        "id": "X08",
+        "address": "B2",
+        "original": 18,
+        "value": 61,
+        "accepted": false,
+        "row": [
+          "00123",
+          61
+        ]
+      },
+      {
+        "id": "X09",
+        "address": "B2",
+        "original": 18,
+        "value": 18.5,
+        "accepted": false,
+        "row": [
+          "00123",
+          18.5
+        ]
+      }
+    ]
+  },
+  {
+    "key": "single",
+    "source": "内置年龄和上下限均 18",
+    "sheet": "Data",
+    "headers": [
+      "工号",
+      "年龄"
+    ],
+    "base": [
+      "00123",
+      18
+    ],
+    "rules": {
+      "A2": "文本必填",
+      "B2": [
+        18,
+        18,
+        true
+      ]
+    },
+    "pass": 1,
+    "reject": 4,
+    "cases": [
+      {
+        "id": "X01",
+        "address": null,
+        "original": null,
+        "value": null,
+        "accepted": true,
+        "row": [
+          "00123",
+          18
+        ]
+      },
+      {
+        "id": "X02",
+        "address": "A2",
+        "original": "00123",
+        "value": null,
+        "accepted": false,
+        "row": [
+          null,
+          18
+        ]
+      },
+      {
+        "id": "X03",
+        "address": "B2",
+        "original": 18,
+        "value": null,
+        "accepted": false,
+        "row": [
+          "00123",
+          null
+        ]
+      },
+      {
+        "id": "X04",
+        "address": "B2",
+        "original": 18,
+        "value": 17,
+        "accepted": false,
+        "row": [
+          "00123",
+          17
+        ]
+      },
+      {
+        "id": "X05",
+        "address": "B2",
+        "original": 18,
+        "value": 19,
+        "accepted": false,
+        "row": [
+          "00123",
+          19
+        ]
+      }
+    ]
+  },
+  {
+    "key": "zero",
+    "source": "TwoZeros.xlsx",
+    "sheet": "Data",
+    "headers": [
+      "数量",
+      "年龄"
+    ],
+    "base": [
+      0,
+      0
+    ],
+    "rules": {
+      "B2": [
+        0,
+        1,
+        true
+      ],
+      "A2": [
+        0,
+        1,
+        true
+      ]
+    },
+    "pass": 3,
+    "reject": 8,
+    "cases": [
+      {
+        "id": "X01",
+        "address": null,
+        "original": null,
+        "value": null,
+        "accepted": true,
+        "row": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "X02",
+        "address": "A2",
+        "original": 0,
+        "value": null,
+        "accepted": false,
+        "row": [
+          null,
+          0
+        ]
+      },
+      {
+        "id": "X03",
+        "address": "B2",
+        "original": 0,
+        "value": null,
+        "accepted": false,
+        "row": [
+          0,
+          null
+        ]
+      },
+      {
+        "id": "X04",
+        "address": "A2",
+        "original": 0,
+        "value": -1,
+        "accepted": false,
+        "row": [
+          -1,
+          0
+        ]
+      },
+      {
+        "id": "X05",
+        "address": "A2",
+        "original": 0,
+        "value": 1,
+        "accepted": true,
+        "row": [
+          1,
+          0
+        ]
+      },
+      {
+        "id": "X06",
+        "address": "A2",
+        "original": 0,
+        "value": 2,
+        "accepted": false,
+        "row": [
+          2,
+          0
+        ]
+      },
+      {
+        "id": "X07",
+        "address": "A2",
+        "original": 0,
+        "value": 0.5,
+        "accepted": false,
+        "row": [
+          0.5,
+          0
+        ]
+      },
+      {
+        "id": "X08",
+        "address": "B2",
+        "original": 0,
+        "value": -1,
+        "accepted": false,
+        "row": [
+          0,
+          -1
+        ]
+      },
+      {
+        "id": "X09",
+        "address": "B2",
+        "original": 0,
+        "value": 1,
+        "accepted": true,
+        "row": [
+          0,
+          1
+        ]
+      },
+      {
+        "id": "X10",
+        "address": "B2",
+        "original": 0,
+        "value": 2,
+        "accepted": false,
+        "row": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": "X11",
+        "address": "B2",
+        "original": 0,
+        "value": 0.5,
+        "accepted": false,
+        "row": [
+          0,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "key": "optional",
+    "source": "MissingAge.xlsx",
+    "sheet": "Data",
+    "headers": [
+      "工号",
+      "年龄"
+    ],
+    "base": [
+      "00123",
+      null
+    ],
+    "rules": {
+      "B2": [
+        18,
+        60,
+        false
+      ]
+    },
+    "pass": 5,
+    "reject": 3,
+    "cases": [
+      {
+        "id": "X01",
+        "address": null,
+        "original": null,
+        "value": null,
+        "accepted": true,
+        "row": [
+          "00123",
+          null
+        ]
+      },
+      {
+        "id": "X02",
+        "address": "B2",
+        "original": null,
+        "value": 17,
+        "accepted": false,
+        "row": [
+          "00123",
+          17
+        ]
+      },
+      {
+        "id": "X03",
+        "address": "B2",
+        "original": null,
+        "value": 18,
+        "accepted": true,
+        "row": [
+          "00123",
+          18
+        ]
+      },
+      {
+        "id": "X04",
+        "address": "B2",
+        "original": null,
+        "value": 19,
+        "accepted": true,
+        "row": [
+          "00123",
+          19
+        ]
+      },
+      {
+        "id": "X05",
+        "address": "B2",
+        "original": null,
+        "value": 59,
+        "accepted": true,
+        "row": [
+          "00123",
+          59
+        ]
+      },
+      {
+        "id": "X06",
+        "address": "B2",
+        "original": null,
+        "value": 60,
+        "accepted": true,
+        "row": [
+          "00123",
+          60
+        ]
+      },
+      {
+        "id": "X07",
+        "address": "B2",
+        "original": null,
+        "value": 61,
+        "accepted": false,
+        "row": [
+          "00123",
+          61
+        ]
+      },
+      {
+        "id": "X08",
+        "address": "B2",
+        "original": null,
+        "value": 18.5,
+        "accepted": false,
+        "row": [
+          "00123",
+          18.5
+        ]
+      }
+    ]
+  },
+  {
+    "key": "formulaText",
+    "source": "内置工号改为 =1+1",
+    "sheet": "Data",
+    "headers": [
+      "工号",
+      "年龄"
+    ],
+    "base": [
+      "=1+1",
+      30
+    ],
+    "rules": {
+      "A2": "文本必填",
+      "B2": [
+        18,
+        60,
+        true
+      ]
+    },
+    "pass": 5,
+    "reject": 5,
+    "cases": [
+      {
+        "id": "X01",
+        "address": null,
+        "original": null,
+        "value": null,
+        "accepted": true,
+        "row": [
+          "=1+1",
+          30
+        ]
+      },
+      {
+        "id": "X02",
+        "address": "A2",
+        "original": "=1+1",
+        "value": null,
+        "accepted": false,
+        "row": [
+          null,
+          30
+        ]
+      },
+      {
+        "id": "X03",
+        "address": "B2",
+        "original": 30,
+        "value": null,
+        "accepted": false,
+        "row": [
+          "=1+1",
+          null
+        ]
+      },
+      {
+        "id": "X04",
+        "address": "B2",
+        "original": 30,
+        "value": 17,
+        "accepted": false,
+        "row": [
+          "=1+1",
+          17
+        ]
+      },
+      {
+        "id": "X05",
+        "address": "B2",
+        "original": 30,
+        "value": 18,
+        "accepted": true,
+        "row": [
+          "=1+1",
+          18
+        ]
+      },
+      {
+        "id": "X06",
+        "address": "B2",
+        "original": 30,
+        "value": 19,
+        "accepted": true,
+        "row": [
+          "=1+1",
+          19
+        ]
+      },
+      {
+        "id": "X07",
+        "address": "B2",
+        "original": 30,
+        "value": 59,
+        "accepted": true,
+        "row": [
+          "=1+1",
+          59
+        ]
+      },
+      {
+        "id": "X08",
+        "address": "B2",
+        "original": 30,
+        "value": 60,
+        "accepted": true,
+        "row": [
+          "=1+1",
+          60
+        ]
+      },
+      {
+        "id": "X09",
+        "address": "B2",
+        "original": 30,
+        "value": 61,
+        "accepted": false,
+        "row": [
+          "=1+1",
+          61
+        ]
+      },
+      {
+        "id": "X10",
+        "address": "B2",
+        "original": 30,
+        "value": 18.5,
+        "accepted": false,
+        "row": [
+          "=1+1",
+          18.5
+        ]
+      }
+    ]
+  },
+  {
+    "key": "combined",
+    "source": "Combined0.xlsx",
+    "sheet": "Data",
+    "headers": [
+      "工号",
+      "部门",
+      "入职日期",
+      "编号",
+      "年龄"
+    ],
+    "base": [
+      "00123",
+      null,
+      46081,
+      "ID&amp;01",
+      0
+    ],
+    "rules": {
+      "E2": [
+        0,
+        1,
+        true
+      ]
+    },
+    "pass": 2,
+    "reject": 4,
+    "cases": [
+      {
+        "id": "X01",
+        "address": null,
+        "original": null,
+        "value": null,
+        "accepted": true,
+        "row": [
+          "00123",
+          null,
+          46081,
+          "ID&amp;01",
+          0
+        ]
+      },
+      {
+        "id": "X02",
+        "address": "E2",
+        "original": 0,
+        "value": null,
+        "accepted": false,
+        "row": [
+          "00123",
+          null,
+          46081,
+          "ID&amp;01",
+          null
+        ]
+      },
+      {
+        "id": "X03",
+        "address": "E2",
+        "original": 0,
+        "value": -1,
+        "accepted": false,
+        "row": [
+          "00123",
+          null,
+          46081,
+          "ID&amp;01",
+          -1
+        ]
+      },
+      {
+        "id": "X04",
+        "address": "E2",
+        "original": 0,
+        "value": 1,
+        "accepted": true,
+        "row": [
+          "00123",
+          null,
+          46081,
+          "ID&amp;01",
+          1
+        ]
+      },
+      {
+        "id": "X05",
+        "address": "E2",
+        "original": 0,
+        "value": 2,
+        "accepted": false,
+        "row": [
+          "00123",
+          null,
+          46081,
+          "ID&amp;01",
+          2
+        ]
+      },
+      {
+        "id": "X06",
+        "address": "E2",
+        "original": 0,
+        "value": 0.5,
+        "accepted": false,
+        "row": [
+          "00123",
+          null,
+          46081,
+          "ID&amp;01",
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "key": "mixed",
+    "source": "Mixed.xlsx",
+    "sheet": "Data",
+    "headers": [
+      " 工号 ",
+      "年龄",
+      "部门",
+      "字面文本",
+      "标记",
+      "空格"
+    ],
+    "base": [
+      "00123",
+      0,
+      null,
+      "=1+1",
+      "tk-M6-private-8624",
+      "   "
+    ],
+    "rules": {
+      "A2": "文本必填"
+    },
+    "pass": 1,
+    "reject": 1,
+    "cases": [
+      {
+        "id": "X01",
+        "address": null,
+        "original": null,
+        "value": null,
+        "accepted": true,
+        "row": [
+          "00123",
+          0,
+          null,
+          "=1+1",
+          "tk-M6-private-8624",
+          "   "
+        ]
+      },
+      {
+        "id": "X02",
+        "address": "A2",
+        "original": "00123",
+        "value": null,
+        "accepted": false,
+        "row": [
+          null,
+          0,
+          null,
+          "=1+1",
+          "tk-M6-private-8624",
+          "   "
+        ]
+      }
+    ]
+  },
+  {
+    "key": "one",
+    "source": "自备单列模板",
+    "sheet": "Data",
+    "headers": [
+      "编号"
+    ],
+    "base": [
+      "00123"
+    ],
+    "rules": {
+      "A2": "文本必填"
+    },
+    "pass": 1,
+    "reject": 1,
+    "cases": [
+      {
+        "id": "X01",
+        "address": null,
+        "original": null,
+        "value": null,
+        "accepted": true,
+        "row": [
+          "00123"
+        ]
+      },
+      {
+        "id": "X02",
+        "address": "A2",
+        "original": "00123",
+        "value": null,
+        "accepted": false,
+        "row": [
+          null
+        ]
+      }
+    ]
+  }
+]
